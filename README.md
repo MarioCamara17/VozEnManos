@@ -47,8 +47,8 @@ usan para entrenar.
 ## Instalación rápida desde GitHub
 
 ```powershell
-git clone https://github.com/TU_USUARIO/VozEnManos_AI_Starter.git
-cd VozEnManos_AI_Starter
+git clone https://github.com/MarioCamara17/VozEnManos.git
+cd VozEnManos
 .\iniciar.ps1
 ```
 
