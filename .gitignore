@@ -1,0 +1,31 @@
+# Entorno y caché
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+*.egg-info/
+
+# Datos personales y derivados de la cámara (no se publican)
+data/**/*.csv
+data/demo/
+data/transcripciones/
+data/referencia/*
+!data/referencia/README.md
+
+# Modelos auxiliares (no se versionan)
+models/clasificador_demo.*
+models/clasificador_v0.3.*
+models/*.part
+
+# Configuración local y registros
+.env
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
